@@ -1,0 +1,19 @@
+{
+  "version": "0.1.13",
+  "date": "2026-11-30",
+  "notes": [
+    "<b>Safer start (PC)</b>: OTO now starts with DirectX 11. If it still doesn't show up, use <b>OTO (safe mode)</b> in the Start menu.",
+    "<b>Skin editor</b>: Settings → MY SKINS → SKIN EDITOR. Click any part of the game and put your own picture there.",
+    "<b>Leaderboard while you play</b>, on the left. TAB hides or shows it.",
+    "<b>Hold ALT</b> for the volume: master, music and hit sounds (wheel or arrow keys).",
+    "New imports: <b>SAVE & EDIT</b>, and EDIT CHART is right on the song list. OTO also has its own little cursor now."
+  ],
+  "windows": {
+    "url": "https://raw.githubusercontent.com/yumekuse/OTO-UPD/main/OTO-PC-0.1.13.zip",
+    "size": 77211681
+  },
+  "android": {
+    "url": "https://raw.githubusercontent.com/yumekuse/OTO-UPD/main/OTO-0.1.13.apk",
+    "size": 66631787
+  }
+}
